@@ -1,0 +1,493 @@
+{
+	"folder": "pointclouds",
+	"filename": "frame_000217.pcd",
+	"path": "pointclouds/frame_000217.pcd",
+	"objects": [
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 4.04549885,
+				"y": 6.67819357,
+				"z": -0.29551876
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 4.99737549,
+				"y": 1.18523538,
+				"z": -0.09698851
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 5.134166,
+				"y": -1.79014462,
+				"z": -0.10289803
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 5.21317482,
+				"y": 4.47143793,
+				"z": -0.08190663
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 5.59082556,
+				"y": -5.1717844,
+				"z": -0.12806444
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 6.40072966,
+				"y": 2.13803279,
+				"z": 0.1025247
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 6.48818088,
+				"y": -2.65219033,
+				"z": 0.07334146
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 8.26897955,
+				"y": 5.83149099,
+				"z": 0.36887429
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 8.65604544,
+				"y": -6.38109851,
+				"z": 0.30436936
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 9.75819159,
+				"y": -4.35749674,
+				"z": 0.50566569
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 10.00092936,
+				"y": 3.17591775,
+				"z": 0.6344636
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 11.46055937,
+				"y": -2.59203672,
+				"z": 0.79843139
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 11.53500652,
+				"y": 1.94795948,
+				"z": 0.85844026
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 13.85327768,
+				"y": -1.65959948,
+				"z": 1.16419532
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 15.76812887,
+				"y": -1.58503807,
+				"z": 1.45046431
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 15.90281963,
+				"y": 1.52077377,
+				"z": 1.50110214
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 18.2104311,
+				"y": 2.22603476,
+				"z": 1.82894476
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 20.04435062,
+				"y": 3.62768602,
+				"z": 2.09282983
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 20.33860016,
+				"y": -3.63048554,
+				"z": 2.04877816
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 13.72644456,
+				"y": 1.44020331,
+				"z": 1.19069952
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 14.20016607,
+				"y": -1.84849274,
+				"z": 1.21550817
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 15.29044075,
+				"y": -1.73562047,
+				"z": 1.37994373
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 18.40111351,
+				"y": -2.30502693,
+				"z": 1.80308593
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 21.44470978,
+				"y": 5.47818772,
+				"z": 2.29715233
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 23.75671832,
+				"y": 1.53212265,
+				"z": 2.63494203
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 24.4072814,
+				"y": -4.02195334,
+				"z": 2.62190723
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 24.99673939,
+				"y": 5.67224073,
+				"z": 2.80890073
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		}
+	]
+}

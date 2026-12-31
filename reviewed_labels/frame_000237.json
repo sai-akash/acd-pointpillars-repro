@@ -1,0 +1,169 @@
+{
+	"folder": "pointclouds",
+	"filename": "frame_000237.pcd",
+	"path": "pointclouds/frame_000237.pcd",
+	"objects": [
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 2.91074526,
+				"y": 2.34936345,
+				"z": -0.46775051
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 5.11444306,
+				"y": 6.7667551,
+				"z": -0.12402473
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 8.50834322,
+				"y": 3.6325202,
+				"z": 0.37096167
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 9.73972082,
+				"y": -14.28701353,
+				"z": 0.60065268
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 9.98492622,
+				"y": 1.21098137,
+				"z": 0.5722177
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 11.56954002,
+				"y": -1.87724096,
+				"z": 0.80681428
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 11.66764641,
+				"y": -11.98196125,
+				"z": 0.88882669
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 12.7235899,
+				"y": -8.6209178,
+				"z": 1.00205151
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 12.7627449,
+				"y": -5.07893109,
+				"z": 0.98044667
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		}
+	]
+}

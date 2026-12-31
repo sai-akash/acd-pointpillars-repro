@@ -1,0 +1,133 @@
+{
+	"folder": "pointclouds",
+	"filename": "frame_000480.pcd",
+	"path": "pointclouds/frame_000480.pcd",
+	"objects": [
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 6.80375028,
+				"y": 3.19256246,
+				"z": 0.44337539
+			},
+			"dimensions": {
+				"length": 0.36107878,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 11.89805174,
+				"y": 3.36896122,
+				"z": 1.33451299
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 12.18226242,
+				"y": -1.35125834,
+				"z": 1.26240553
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 16.75257301,
+				"y": 3.50734425,
+				"z": 2.25016818
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0.0,
+				"y": 0.0,
+				"z": 0.0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 16.58954811,
+				"y": -1.055354,
+				"z": 1.93217719
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 21.16887093,
+				"y": 3.68694544,
+				"z": 3.169173
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			}
+		},
+		{
+			"name": "cone",
+			"centroid": {
+				"x": 21.23106575,
+				"y": -0.67092234,
+				"z": 3.05340219
+			},
+			"dimensions": {
+				"length": 0.35,
+				"width": 0.35,
+				"height": 0.45
+			},
+			"rotations": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			}
+		}
+	]
+}

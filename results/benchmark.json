@@ -1,0 +1,30 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "torch": "2.8.0+cu128",
+ "cuda": "12.8",
+ "cpu_count": 64,
+ "num_workers": 10,
+ "train_frames": 2173,
+ "dataloader_batches_per_s": 22.284650849482745,
+ "pp_baseline": {
+  "train_step_s_median": 0.09173653100151569,
+  "train_step_s_p90": 0.096868366911076,
+  "peak_mem_GiB": 10.513704776763916,
+  "epoch_min_est": 0.830215605563717,
+  "run_80ep_h_est": 1.1955104720117524,
+  "inference_ms_batch1": 20.628232670820914,
+  "FPS": 48.477250376108174
+ },
+ "acd_full": {
+  "train_step_s_median": 0.1408462039544247,
+  "train_step_s_p90": 0.14783023156924172,
+  "peak_mem_GiB": 4.494417667388916,
+  "epoch_min_est": 1.2746581457875437,
+  "run_80ep_h_est": 1.835507729934063,
+  "inference_ms_batch1": 12.011125628751788,
+  "FPS": 83.25614358792792
+ },
+ "data_loading_is_bottleneck": false,
+ "ablation_6_configs_1_seed_h_est": 9.093054605837445,
+ "ablation_18_runs_h_est_single_gpu": 27.279163817512334
+}

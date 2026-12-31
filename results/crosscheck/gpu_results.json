@@ -1,0 +1,58 @@
+[
+ {
+  "test": "BEV IoU: OpenPCDet CUDA kernel vs ours (2000x2000)",
+  "status": "DISCREPANCY",
+  "max_abs_err": 0.041188210248947144,
+  "tolerance": 0.0001,
+  "notes": "mean |diff| 3.45e-06; differences come from the kernel's 1 cm corner margin"
+ },
+ {
+  "test": "3D IoU: OpenPCDet boxes_iou3d_gpu (CUDA) vs ours",
+  "status": "DISCREPANCY",
+  "max_abs_err": 0.03641396760940552,
+  "tolerance": 0.0001,
+  "notes": ""
+ },
+ {
+  "test": "NMS: OpenPCDet nms_gpu (CUDA) vs ours, IoU 0.01, 4000 cone boxes",
+  "status": "PASS",
+  "max_abs_err": 0,
+  "tolerance": 0,
+  "notes": "kept 407 vs 407"
+ },
+ {
+  "test": "KITTI rotate_iou_gpu_eval (real numba CUDA) vs ours, lidar->camera converted",
+  "status": "PASS",
+  "max_abs_err": 1.4455347636777027e-05,
+  "tolerance": 0.0001,
+  "notes": "500x500 pairs, mean |diff| 8.16e-09. Re-run 2026-12-30 11:58 UTC on the same RTX 4090 pod, after fixing the test's lidar->camera conversion (gpu_crosscheck.kitti_cuda() run alone). The first full run (err 0.408, see results/gpu_crosscheck.log) compared un-converted boxes."
+ },
+ {
+  "test": "baseline: CUDA fp32 vs CPU fp32 head outputs",
+  "status": "PASS",
+  "max_abs_err": 1.0967254638671875e-05,
+  "tolerance": 0.001,
+  "notes": "loss CPU 2.42105 CUDA 2.42105"
+ },
+ {
+  "test": "baseline: CUDA AMP vs CPU fp32 head outputs",
+  "status": "PASS",
+  "max_abs_err": 0.003323078155517578,
+  "tolerance": 0.05,
+  "notes": "loss CPU 2.42105 CUDA 2.42080"
+ },
+ {
+  "test": "acd_full: CUDA fp32 vs CPU fp32 head outputs",
+  "status": "PASS",
+  "max_abs_err": 5.245208740234375e-06,
+  "tolerance": 0.001,
+  "notes": "loss CPU 3.23791 CUDA 3.23791"
+ },
+ {
+  "test": "acd_full: CUDA AMP vs CPU fp32 head outputs",
+  "status": "PASS",
+  "max_abs_err": 0.0033164024353027344,
+  "tolerance": 0.05,
+  "notes": "loss CPU 3.23791 CUDA 3.23764"
+ }
+]

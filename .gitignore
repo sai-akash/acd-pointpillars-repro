@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+third_party/.venv/
+third_party/build_iou3d_cpu/
+third_party/build_iou3d_cuda/
+# everything a run writes; only the shipped ground alignment is tracked
+work/*
+!work/ground_align.json
+!work/ground_align_report.json

@@ -1,0 +1,23 @@
+[PASS] dataset: SHA256SUMS.txt present (delivered baseline checksums) /workspace/acd/pointcloud_annotation_3000/SHA256SUMS.txt
+[PASS] dataset: point clouds present 3000 files
+[PASS] dataset: every present point cloud matches the delivered checksum 3000/3000 ok
+       info: 3000/3000 dataset label files equal the delivered baseline (3000 on a clean extraction; the overlay supplies reviewed versions)
+[PASS] overlay: MANIFEST.json hashes match every overlay file; all reviewed/val/test frames covered c78a51ba3cc49543
+[PASS] overlay: 655 reviewed frames 655
+[PASS] overlay: owner's local reviews of frames 400-500 all present 101/101
+[PASS] overlay: frames 400-500 overlay versions differ from the delivered baseline labels (review is applied) 101/101 differ
+       info: 636/655 overlay files differ from delivered labels
+[PASS] overlay: frame_000704 object 7 corrected to length 0.35 (documented in splits/label_corrections.json) {'length': 0.35, 'width': 0.35, 'height': 0.45}
+[PASS] split: sizes train/val/test = 2173/152/308 2173/152/308
+[PASS] split: no overlap 
+[PASS] split: excluded = 45 needs_review + frame_000501 
+[PASS] split: every frame id exists in the dataset manifest 
+[PASS] split: no rosbag shared between train and val/test 
+[PASS] split: every val/test frame is a reviewed overlay frame 
+[PASS] loader: load_frame() returns the overlay labels (frames 400-500 in val/test, frame 704) 11 frames
+[PASS] ground alignment: shipped work/ground_align.json present 
+[PASS] ground alignment: covers all 3000 frames 3000
+[PASS] ground alignment: recomputed from scratch for complete bags == shipped (bit-for-bit up to 1e-9) 3 bags, 27 frames, max |diff| 0.00e+00
+
+18 checks, 0 failed
+VERIFY_EXIT=0

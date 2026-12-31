@@ -1,0 +1,712 @@
+{
+ "/home/hao/rosbag/Calibration/rosbag2_2026_08_21-12_47_13_720x540_mcap": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -11.551434018380297,
+  "bag_roll_deg": -0.5291280134053246,
+  "bag_sensor_height": 0.9851490594836738
+ },
+ "/home/hao/rosbag/HESAI_AT128": {
+  "frames": 10,
+  "valid_fits": 10,
+  "own_fit_used": 10,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -1.3152988942919788,
+  "bag_roll_deg": 0.021533361709513452,
+  "bag_sensor_height": 1.0748770136971793
+ },
+ "/home/hao/rosbag/acceleration/rosbag2_2026_05_17-20_05_22": {
+  "frames": 81,
+  "valid_fits": 81,
+  "own_fit_used": 81,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.05943470035519,
+  "bag_roll_deg": -0.5500171069792612,
+  "bag_sensor_height": 1.0812941945908299
+ },
+ "/home/hao/rosbag/acceleration/rosbag2_2026_05_17-21_14_11": {
+  "frames": 108,
+  "valid_fits": 108,
+  "own_fit_used": 108,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.487771459668043,
+  "bag_roll_deg": 0.1419282153886331,
+  "bag_sensor_height": 1.1205752535871527
+ },
+ "/home/hao/rosbag/acceleration/rosbag2_2026_05_17-21_19_11": {
+  "frames": 79,
+  "valid_fits": 79,
+  "own_fit_used": 79,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.565954592096773,
+  "bag_roll_deg": 0.4000958644117529,
+  "bag_sensor_height": 1.1234902249511616
+ },
+ "/home/hao/rosbag/acceleration/rosbag2_2026_09_06-13_51_02": {
+  "frames": 52,
+  "valid_fits": 52,
+  "own_fit_used": 52,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.950248416627032,
+  "bag_roll_deg": -0.17587930143450056,
+  "bag_sensor_height": 0.9789990668708005
+ },
+ "/home/hao/rosbag/acceleration/rosbag2_2026_09_06-14_02_30": {
+  "frames": 25,
+  "valid_fits": 25,
+  "own_fit_used": 24,
+  "consensus_used": 1,
+  "consensus_support": 0.96,
+  "bag_pitch_deg": -9.71756585706237,
+  "bag_roll_deg": -0.17511020488623577,
+  "bag_sensor_height": 0.9718786055350929
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_05_03-19_22_49": {
+  "frames": 119,
+  "valid_fits": 119,
+  "own_fit_used": 117,
+  "consensus_used": 2,
+  "consensus_support": 0.8991596638655462,
+  "bag_pitch_deg": -0.16425905810306035,
+  "bag_roll_deg": -0.10416095842316585,
+  "bag_sensor_height": 1.146866662241324
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_05_03-19_45_36": {
+  "frames": 45,
+  "valid_fits": 45,
+  "own_fit_used": 43,
+  "consensus_used": 2,
+  "consensus_support": 0.9111111111111111,
+  "bag_pitch_deg": -0.2400153773225587,
+  "bag_roll_deg": -0.06275639110751884,
+  "bag_sensor_height": 1.142338727929961
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_05_17-19_49_46": {
+  "frames": 50,
+  "valid_fits": 50,
+  "own_fit_used": 50,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.085501666026648,
+  "bag_roll_deg": -0.4589670158618237,
+  "bag_sensor_height": 1.0867688059154084
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_08_21-11_36_14": {
+  "frames": 41,
+  "valid_fits": 41,
+  "own_fit_used": 41,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -11.510408644720842,
+  "bag_roll_deg": -0.8714900155316992,
+  "bag_sensor_height": 0.9780842617254778
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_08_21-11_37_40": {
+  "frames": 15,
+  "valid_fits": 15,
+  "own_fit_used": 15,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -11.49727763863871,
+  "bag_roll_deg": -1.2593006728086376,
+  "bag_sensor_height": 0.9859970158177432
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_11_01-19_34_56": {
+  "frames": 60,
+  "valid_fits": 54,
+  "own_fit_used": 52,
+  "consensus_used": 8,
+  "consensus_support": 0.9259259259259259,
+  "bag_pitch_deg": -9.800415632386445,
+  "bag_roll_deg": -0.09285561938411946,
+  "bag_sensor_height": 0.9361765604764711
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_11_01-19_49_17": {
+  "frames": 15,
+  "valid_fits": 6,
+  "own_fit_used": 5,
+  "consensus_used": 10,
+  "consensus_support": 0.6666666666666666,
+  "bag_pitch_deg": -10.805764801311746,
+  "bag_roll_deg": -1.5313690776139086,
+  "bag_sensor_height": 0.9664724297924403
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_11_01-19_52_54": {
+  "frames": 15,
+  "valid_fits": 9,
+  "own_fit_used": 9,
+  "consensus_used": 6,
+  "consensus_support": 0.7777777777777778,
+  "bag_pitch_deg": -11.968344294138431,
+  "bag_roll_deg": -1.8198658386761566,
+  "bag_sensor_height": 1.1038984371380667
+ },
+ "/home/hao/rosbag/autocross/rosbag2_2026_11_01-19_54_15": {
+  "frames": 82,
+  "valid_fits": 82,
+  "own_fit_used": 80,
+  "consensus_used": 2,
+  "consensus_support": 0.9512195121951219,
+  "bag_pitch_deg": -9.9257958604486,
+  "bag_roll_deg": 0.0767131115584424,
+  "bag_sensor_height": 0.9292097021969932
+ },
+ "/home/hao/rosbag/rosbag2_2026_05_10-09_26_52": {
+  "frames": 53,
+  "valid_fits": 53,
+  "own_fit_used": 53,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 0.008180374872040132,
+  "bag_roll_deg": 0.0011050250143427687,
+  "bag_sensor_height": 0.8824217275016607
+ },
+ "/home/hao/rosbag/rosbag2_2026_05_10-23_00_03": {
+  "frames": 8,
+  "valid_fits": 8,
+  "own_fit_used": 8,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.531621587815808,
+  "bag_roll_deg": 0.06090775033016256,
+  "bag_sensor_height": 0.8917527867500219
+ },
+ "/home/hao/rosbag/rosbag2_2026_05_11-00_11_28": {
+  "frames": 17,
+  "valid_fits": 17,
+  "own_fit_used": 17,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.503333426721877,
+  "bag_roll_deg": 0.06660574758892385,
+  "bag_sensor_height": 0.8915752200021193
+ },
+ "/home/hao/rosbag/rosbag2_2026_05_11-13_35_43": {
+  "frames": 43,
+  "valid_fits": 43,
+  "own_fit_used": 43,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.791280081174413,
+  "bag_roll_deg": -0.7311951731969979,
+  "bag_sensor_height": 0.8891910233476521
+ },
+ "/home/hao/rosbag/rosbag2_2026_05_12-18_23_56": {
+  "frames": 60,
+  "valid_fits": 60,
+  "own_fit_used": 60,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.787118803531845,
+  "bag_roll_deg": 0.0728181031625553,
+  "bag_sensor_height": 0.8893545711127916
+ },
+ "/home/hao/rosbag/rosbag2_2026_06_18-16_51_33_mcap": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -16.558835712720754,
+  "bag_roll_deg": 7.645118122255135,
+  "bag_sensor_height": 1.4226135080051339
+ },
+ "/home/hao/rosbag/rosbag2_2026_06_18-16_53_13_mcap": {
+  "frames": 16,
+  "valid_fits": 16,
+  "own_fit_used": 16,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -4.935313096565697,
+  "bag_roll_deg": 0.867463981215039,
+  "bag_sensor_height": 1.3414062648917275
+ },
+ "/home/hao/rosbag/skidpad/rosbag2_2026_05_17-19_25_03": {
+  "frames": 102,
+  "valid_fits": 102,
+  "own_fit_used": 102,
+  "consensus_used": 0,
+  "consensus_support": 0.9803921568627451,
+  "bag_pitch_deg": -8.40700944698828,
+  "bag_roll_deg": 0.015669502727501054,
+  "bag_sensor_height": 1.1296069621822722
+ },
+ "/home/hao/rosbag/trackdrive/rosbag2_2026_05_17-20_30_46": {
+  "frames": 525,
+  "valid_fits": 525,
+  "own_fit_used": 525,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.087026104220488,
+  "bag_roll_deg": -0.5570704166861395,
+  "bag_sensor_height": 1.0878338754734496
+ },
+ "/home/hao/rosbag/trackdrive/rosbag2_2026_06_18-20_31_49": {
+  "frames": 34,
+  "valid_fits": 0,
+  "own_fit_used": 0,
+  "consensus_used": 0,
+  "consensus_support": 0,
+  "bag_pitch_deg": null,
+  "bag_roll_deg": null,
+  "bag_sensor_height": null
+ },
+ "/home/hao/rosbags/acceleration_launch/rosbag2_2026_09_21-18_57_33": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -11.415417018038477,
+  "bag_roll_deg": -1.5895514605461296,
+  "bag_sensor_height": 1.0494700594503854
+ },
+ "/home/hao/rosbags/acceleration_launch/rosbag2_2026_09_27-19_27_47": {
+  "frames": 4,
+  "valid_fits": 4,
+  "own_fit_used": 4,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -10.085040959144406,
+  "bag_roll_deg": 0.31632567561241953,
+  "bag_sensor_height": 0.9849189763330818
+ },
+ "/home/hao/rosbags/acceleration_launch/rosbag2_2026_09_29-21_00_12": {
+  "frames": 78,
+  "valid_fits": 78,
+  "own_fit_used": 78,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.931719357089005,
+  "bag_roll_deg": -0.14859953168754533,
+  "bag_sensor_height": 0.9736718308408807
+ },
+ "/home/hao/rosbags/autocross_launch/rosbag2_2026_10_18-16_35_02_last30pct": {
+  "frames": 20,
+  "valid_fits": 20,
+  "own_fit_used": 19,
+  "consensus_used": 1,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -10.29437033699325,
+  "bag_roll_deg": 0.5786406102264361,
+  "bag_sensor_height": 0.9768627293323714
+ },
+ "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-17_41_11_mcap": {
+  "frames": 29,
+  "valid_fits": 27,
+  "own_fit_used": 27,
+  "consensus_used": 2,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.658498677828488,
+  "bag_roll_deg": 0.1679515278759331,
+  "bag_sensor_height": 1.0978649844986859
+ },
+ "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_05_00": {
+  "frames": 26,
+  "valid_fits": 26,
+  "own_fit_used": 26,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.478981455820461,
+  "bag_roll_deg": 0.02992060236531791,
+  "bag_sensor_height": 1.1027966027554659
+ },
+ "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_08_25": {
+  "frames": 31,
+  "valid_fits": 29,
+  "own_fit_used": 29,
+  "consensus_used": 2,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.575865586105657,
+  "bag_roll_deg": 0.15974038004903543,
+  "bag_sensor_height": 1.0994127249693157
+ },
+ "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_09_56": {
+  "frames": 3,
+  "valid_fits": 3,
+  "own_fit_used": 3,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.547377142652474,
+  "bag_roll_deg": -0.042482706916574534,
+  "bag_sensor_height": 1.1030686998500623
+ },
+ "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_10_08": {
+  "frames": 31,
+  "valid_fits": 29,
+  "own_fit_used": 29,
+  "consensus_used": 2,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -8.613703658537972,
+  "bag_roll_deg": 0.10948118819879586,
+  "bag_sensor_height": 1.100992630368637
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/FSF_rosbag/rosbag2_2026_08_28-09_14_21": {
+  "frames": 17,
+  "valid_fits": 17,
+  "own_fit_used": 17,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.342213856932228,
+  "bag_roll_deg": -0.302377172102474,
+  "bag_sensor_height": 0.9471737700524496
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/FSF_rosbag/rosbag2_2026_08_28-09_24_38": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.651272555408847,
+  "bag_roll_deg": -0.37224466185347976,
+  "bag_sensor_height": 0.9548918566512902
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/FSF_rosbag/rosbag2_2026_08_28-09_26_28": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.609333723295004,
+  "bag_roll_deg": -0.5379865594983972,
+  "bag_sensor_height": 0.9476472432142069
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/FSF_rosbag/rosbag2_2026_08_28-09_28_20": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -9.601739368564036,
+  "bag_roll_deg": -0.2451540551839019,
+  "bag_sensor_height": 0.9560733027801234
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/VSV/rosbag2_2026_07_03-10_58_08": {
+  "frames": 30,
+  "valid_fits": 29,
+  "own_fit_used": 29,
+  "consensus_used": 1,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -10.7146762015902,
+  "bag_roll_deg": 0.21007775801407724,
+  "bag_sensor_height": 0.8757977741914132
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/autocross/rosbag2_2026_10_04-19_42_16": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -10.692637550853398,
+  "bag_roll_deg": -0.18257906169378538,
+  "bag_sensor_height": 1.029655013164688
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_01_06-00_27_58": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -1.036993207800781,
+  "bag_roll_deg": 2.4221198673541378,
+  "bag_sensor_height": 0.6689407045901359
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_01_06-00_28_11": {
+  "frames": 48,
+  "valid_fits": 48,
+  "own_fit_used": 25,
+  "consensus_used": 23,
+  "consensus_support": 0.5416666666666666,
+  "bag_pitch_deg": 2.755634045277805,
+  "bag_roll_deg": 0.8726847571078353,
+  "bag_sensor_height": 0.6663092885274069
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_01_06-00_35_48": {
+  "frames": 23,
+  "valid_fits": 23,
+  "own_fit_used": 16,
+  "consensus_used": 7,
+  "consensus_support": 0.7391304347826086,
+  "bag_pitch_deg": 3.037132197648465,
+  "bag_roll_deg": 4.536104705942209,
+  "bag_sensor_height": 0.5922409086513737
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_01_06-00_37_55": {
+  "frames": 25,
+  "valid_fits": 25,
+  "own_fit_used": 24,
+  "consensus_used": 1,
+  "consensus_support": 0.96,
+  "bag_pitch_deg": 2.6043605076281926,
+  "bag_roll_deg": -0.8866310446351638,
+  "bag_sensor_height": 0.6624848251721495
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_01_06-00_39_22": {
+  "frames": 14,
+  "valid_fits": 14,
+  "own_fit_used": 14,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 0.7434649174718105,
+  "bag_roll_deg": 0.8882909697209942,
+  "bag_sensor_height": 0.6287501146165513
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_01_06-01_08_51": {
+  "frames": 144,
+  "valid_fits": 55,
+  "own_fit_used": 55,
+  "consensus_used": 89,
+  "consensus_support": 0.09090909090909091,
+  "bag_pitch_deg": -11.744705737118593,
+  "bag_roll_deg": -12.409184783786843,
+  "bag_sensor_height": 1.2336714103056377
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_15-23_27_05": {
+  "frames": 44,
+  "valid_fits": 44,
+  "own_fit_used": 44,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 0.00892641258114367,
+  "bag_roll_deg": -1.333198484404513,
+  "bag_sensor_height": 0.6579830059800953
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_15-23_32_11": {
+  "frames": 34,
+  "valid_fits": 34,
+  "own_fit_used": 34,
+  "consensus_used": 0,
+  "consensus_support": 0.9705882352941176,
+  "bag_pitch_deg": 0.04258664713586956,
+  "bag_roll_deg": -1.160726818417106,
+  "bag_sensor_height": 0.689369316615881
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_15-23_37_02": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 2.814265699119903,
+  "bag_roll_deg": -0.4438464104117801,
+  "bag_sensor_height": 0.689690329653986
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_15-23_41_27": {
+  "frames": 28,
+  "valid_fits": 28,
+  "own_fit_used": 28,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 0.4458248179972508,
+  "bag_roll_deg": -1.7724721950500815,
+  "bag_sensor_height": 0.6721557696589124
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_15-23_44_58": {
+  "frames": 34,
+  "valid_fits": 34,
+  "own_fit_used": 33,
+  "consensus_used": 1,
+  "consensus_support": 0.9705882352941176,
+  "bag_pitch_deg": -2.616369796267517,
+  "bag_roll_deg": -0.1508479055097976,
+  "bag_sensor_height": 0.6895854504622075
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_15-23_48_02": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 1.3423971087729194,
+  "bag_roll_deg": -0.2934063870531593,
+  "bag_sensor_height": 0.6691856960411898
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_15-23_52_31": {
+  "frames": 39,
+  "valid_fits": 39,
+  "own_fit_used": 37,
+  "consensus_used": 2,
+  "consensus_support": 0.9487179487179487,
+  "bag_pitch_deg": -1.640447378589097,
+  "bag_roll_deg": -0.5862349755819609,
+  "bag_sensor_height": 0.6803635104052125
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_16-00_00_21": {
+  "frames": 36,
+  "valid_fits": 36,
+  "own_fit_used": 35,
+  "consensus_used": 1,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -1.3161730223048373,
+  "bag_roll_deg": -1.8727447071119918,
+  "bag_sensor_height": 0.6608932440427522
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_16-00_04_43": {
+  "frames": 34,
+  "valid_fits": 34,
+  "own_fit_used": 30,
+  "consensus_used": 4,
+  "consensus_support": 0.9117647058823529,
+  "bag_pitch_deg": 0.7327995221915025,
+  "bag_roll_deg": -3.2438854236240577,
+  "bag_sensor_height": 0.6957010591430718
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_02_16-00_10_47": {
+  "frames": 29,
+  "valid_fits": 29,
+  "own_fit_used": 28,
+  "consensus_used": 1,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -0.5495513601819496,
+  "bag_roll_deg": 0.1244490195602101,
+  "bag_sensor_height": 0.6859097240639295
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_21-05_25_27": {
+  "frames": 42,
+  "valid_fits": 0,
+  "own_fit_used": 0,
+  "consensus_used": 0,
+  "consensus_support": 0,
+  "bag_pitch_deg": null,
+  "bag_roll_deg": null,
+  "bag_sensor_height": null
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_22-20_46_41": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 2.0791363288070124,
+  "bag_roll_deg": -1.3622401669814237,
+  "bag_sensor_height": 1.108017743343287
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_22-23_10_55": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 2.349440942880691,
+  "bag_roll_deg": -1.0920277434254257,
+  "bag_sensor_height": 1.1032480613096771
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_22-23_47_30": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 1.5574978529335064,
+  "bag_roll_deg": -0.3438329521834863,
+  "bag_sensor_height": 1.1420050068246776
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_23-01_16_15": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 1.7650865813632763,
+  "bag_roll_deg": -0.599066739101448,
+  "bag_sensor_height": 1.0913676560612147
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_23-22_00_15": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 1.4707480913370063,
+  "bag_roll_deg": -0.38942978800514855,
+  "bag_sensor_height": 1.1618057151106596
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_23-23_11_14": {
+  "frames": 9,
+  "valid_fits": 9,
+  "own_fit_used": 9,
+  "consensus_used": 0,
+  "consensus_support": 0.8888888888888888,
+  "bag_pitch_deg": 1.1146047052607226,
+  "bag_roll_deg": -0.09876549266906713,
+  "bag_sensor_height": 1.1075422204965901
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_26-21_59_01": {
+  "frames": 180,
+  "valid_fits": 166,
+  "own_fit_used": 161,
+  "consensus_used": 19,
+  "consensus_support": 0.9457831325301205,
+  "bag_pitch_deg": -0.02279666480054481,
+  "bag_roll_deg": -0.3000974010738694,
+  "bag_sensor_height": 1.0507618382180177
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_26-22_48_55": {
+  "frames": 181,
+  "valid_fits": 167,
+  "own_fit_used": 164,
+  "consensus_used": 17,
+  "consensus_support": 0.9341317365269461,
+  "bag_pitch_deg": 0.003556752555498346,
+  "bag_roll_deg": -0.2985751730905604,
+  "bag_sensor_height": 1.0301126061669685
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_04_29-23_06_04": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -5.469737212019405,
+  "bag_roll_deg": 0.22734455785431665,
+  "bag_sensor_height": 1.137855077284841
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_05_03-16_32_19": {
+  "frames": 4,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 3,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": -1.8390312798304491,
+  "bag_roll_deg": 0.34422277934432943,
+  "bag_sensor_height": 1.0560519504805124
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_05_03-18_34_39": {
+  "frames": 1,
+  "valid_fits": 1,
+  "own_fit_used": 1,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 1.702674646448634,
+  "bag_roll_deg": -1.5866655233760176,
+  "bag_sensor_height": 0.9820553171923714
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/rosbag2_2026_05_03-18_36_22": {
+  "frames": 26,
+  "valid_fits": 26,
+  "own_fit_used": 26,
+  "consensus_used": 0,
+  "consensus_support": 1.0,
+  "bag_pitch_deg": 0.29692874380414636,
+  "bag_roll_deg": -0.28394148030668986,
+  "bag_sensor_height": 1.1094172951466692
+ },
+ "/media/hao/\u56fd\u5185 2/rosbag/skidpad/rosbag2_2026_05_17-19_25_03": {
+  "frames": 85,
+  "valid_fits": 85,
+  "own_fit_used": 85,
+  "consensus_used": 0,
+  "consensus_support": 0.9647058823529412,
+  "bag_pitch_deg": -8.475907487522964,
+  "bag_roll_deg": -0.03653839225936193,
+  "bag_sensor_height": 1.131116342980875
+ }
+}

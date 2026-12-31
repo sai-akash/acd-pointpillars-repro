@@ -1,0 +1,14 @@
+{
+ "_doc": "Corrections applied by prepare_reviewed.py to the reviewed-label overlay only (never to dataset/labels). Each entry: frame, object index in the reviewed file, original values, new values, decision and evidence.",
+ "corrections": [
+  {
+   "frame": "frame_000704",
+   "object_index": 7,
+   "match": {"centroid": {"x": 19.073, "y": 1.721}, "dimensions": {"length": 0.02}},
+   "set": {"dimensions": {"length": 0.35}},
+   "decided": "2026-12-30",
+   "decision": "Visual inspection confirms a cone: two high-intensity returns (~20-30 vs ~5-10 ground) at (18.9, 1.7) inside the 0.35 m template footprint, and a return ~0.2 m above the local ground line (z 1.94 vs 1.74), matching the signature of its pair cone #6 at (18.81, -2.36); the box also completes the frame's left/right cone-pair pattern (~4.4 m spacing). Only the length (0.02 m, an accidental resize by the reviewer) is corrected to the 0.35 m template; centroid, width, height and yaw unchanged.",
+   "evidence": "docs/frame_000704_inspection.png"
+  }
+ ]
+}

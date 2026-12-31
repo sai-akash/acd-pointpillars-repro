@@ -1,0 +1,33 @@
+{
+ "test_bags": [
+  "/home/hao/rosbag/rosbag2_2026_06_18-16_53_13_mcap",
+  "/home/hao/rosbag/autocross/rosbag2_2026_08_21-11_37_40",
+  "/home/hao/rosbag/skidpad/rosbag2_2026_05_17-19_25_03",
+  "/home/hao/rosbag/autocross/rosbag2_2026_05_17-19_49_46",
+  "/home/hao/rosbag/rosbag2_2026_05_10-09_26_52",
+  "/home/hao/rosbag/acceleration/rosbag2_2026_09_06-14_02_30",
+  "/home/hao/rosbag/rosbag2_2026_05_10-23_00_03",
+  "/home/hao/rosbag/HESAI_AT128",
+  "/home/hao/rosbags/acceleration_launch/rosbag2_2026_09_29-21_00_12",
+  "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-17_41_11_mcap",
+  "/home/hao/rosbags/acceleration_launch/rosbag2_2026_09_21-18_57_33",
+  "/home/hao/rosbag/autocross/rosbag2_2026_11_01-19_49_17",
+  "/home/hao/rosbag/autocross/rosbag2_2026_11_01-19_52_54",
+  "/home/hao/rosbag/rosbag2_2026_06_18-16_51_33_mcap",
+  "/home/hao/rosbag/Calibration/rosbag2_2026_08_21-12_47_13_720x540_mcap",
+  "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_08_25",
+  "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_10_08",
+  "/home/hao/rosbag/rosbag2_2026_05_11-00_11_28",
+  "/home/hao/rosbag/autocross/rosbag2_2026_05_03-19_45_36"
+ ],
+ "val_bags": [
+  "/home/hao/rosbags/autocross_launch/rosbag2_2026_10_18-16_35_02_last30pct",
+  "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_05_00",
+  "/home/hao/rosbag/trackdrive/rosbag2_2026_06_18-20_31_49",
+  "/home/hao/rosbag/rosbag2_2026_05_11-13_35_43",
+  "/home/hao/rosbag/rosbag2_2026_05_12-18_23_56",
+  "/home/hao/rosbag/acceleration/rosbag2_2026_09_06-13_51_02",
+  "/home/hao/rosbag/autocross/rosbag2_2026_08_21-11_36_14",
+  "/home/hao/rosbags/skidpad_launch/rosbag2_2026_06_14-21_09_56"
+ ]
+}

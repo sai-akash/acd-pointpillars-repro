@@ -1,0 +1,410 @@
+[
+ {
+  "test": "PFN (max) vs PillarVFE, BN eval",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "in-dim 10 both, out (3000, 64) vs (3000, 64)"
+ },
+ {
+  "test": "PFN (max) vs PillarVFE, BN train",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "in-dim 10 both, out (3000, 64) vs (3000, 64)"
+ },
+ {
+  "test": "Scatter vs PointPillarScatter",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 0.0,
+  "notes": "BEV tensor (3, 64, 768, 640) = (B, C, ny, nx)"
+ },
+ {
+  "test": "BEV convention: point -> pillar (iy,ix) -> anchor (x,y)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.048485755920410156,
+  "tolerance": 0.1,
+  "notes": "point (12.34,-3.21) -> pillar (319,246) -> anchor (12.339,-3.258); dim2=y, dim3=x"
+ },
+ {
+  "test": "Backbone vs BaseBEVBackbone (strict state_dict load), BN eval",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 0.0001,
+  "notes": "out (2, 384, 32, 40)"
+ },
+ {
+  "test": "Backbone vs BaseBEVBackbone (strict state_dict load), BN train",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 0.0001,
+  "notes": "out (2, 384, 32, 40)"
+ },
+ {
+  "test": "Backbone full-size feature map shape",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": null,
+  "tolerance": null,
+  "notes": "input (1,64,768,640) -> (1, 384, 384, 320), expected (1, 384, 384, 320); params identical: 4806400 vs 4806400"
+ },
+ {
+  "test": "Anchors vs AnchorGenerator(align_center=True)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 3.814697265625e-06,
+  "tolerance": 0.0001,
+  "notes": "ours align_center=False; layout (y, x, rot) both; OpenPCDet KITTI PointPillars config uses align_center=False"
+ },
+ {
+  "test": "Anchors vs AnchorGenerator(align_center=False)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 1.9073486328125e-06,
+  "tolerance": 0.0001,
+  "notes": "ours align_center=False; layout (y, x, rot) both; OpenPCDet KITTI PointPillars config uses align_center=False"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [real frame_000002]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=8 pos=46 ign=64 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [real frame_000149]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=9 pos=60 ign=62 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [real frame_000456]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=9 pos=62 ign=58 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [real frame_000731]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=9 pos=56 ign=70 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [synthetic exact-on-anchor]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=3 pos=30 ign=0 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [synthetic between anchors]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=3 pos=24 ign=0 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [synthetic yaw=pi/4]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=3 pos=24 ign=18 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [synthetic tiny l=0.02]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=3 pos=16 ign=0 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [synthetic large 1.2 m]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=3 pos=310 ign=0 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [synthetic overlapping pair]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=2 pos=16 ign=4 label mismatches=0"
+ },
+ {
+  "test": "Target assignment vs AxisAlignedTargetAssigner [synthetic empty]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": "gt=0 pos=0 ign=0 label mismatches=0"
+ },
+ {
+  "test": "Box encode vs ResidualCoder.encode_torch",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": ""
+ },
+ {
+  "test": "Box decode vs ResidualCoder.decode_torch (|code|~N(0,0.5))",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-05,
+  "notes": ""
+ },
+ {
+  "test": "Box decode, extreme size codes (log-size=6)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 0.0001,
+  "notes": "OpenPCDet does not clamp exp(); a clamp in ours would show here"
+ },
+ {
+  "test": "Loss cls vs AnchorHeadSingle.get_loss",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": "rel 1e-5",
+  "notes": "OpenPCDet 1.145929 ours 1.145929"
+ },
+ {
+  "test": "Loss loc (SmoothL1, sin-diff) vs AnchorHeadSingle.get_loss",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.384185791015625e-07,
+  "tolerance": "rel 1e-5",
+  "notes": "OpenPCDet 1.859567 ours 1.859567"
+ },
+ {
+  "test": "Loss dir vs AnchorHeadSingle.get_loss",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 1.4901161193847656e-08,
+  "tolerance": "rel 1e-5",
+  "notes": "OpenPCDet 0.158708 ours 0.158708"
+ },
+ {
+  "test": "Loss total vs AnchorHeadSingle.get_loss",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.384185791015625e-07,
+  "tolerance": "rel 1e-5",
+  "notes": "OpenPCDet 3.164204 ours 3.164204"
+ },
+ {
+  "test": "Loss gradients wrt head weights vs OpenPCDet",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 3.725290298461914e-09,
+  "tolerance": 1e-06,
+  "notes": ""
+ },
+ {
+  "test": "Decoded boxes (incl. direction classifier) vs generate_predicted_boxes",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 0.0001,
+  "notes": ""
+ },
+ {
+  "test": "Scores vs generate_predicted_boxes",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 1e-06,
+  "notes": ""
+ },
+ {
+  "test": "Score threshold + NMS vs class_agnostic_nms [head output]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 0,
+  "notes": "kept OpenPCDet 0 ours 0 (nms_gpu replaced by CPU replica)"
+ },
+ {
+  "test": "Score threshold + NMS vs class_agnostic_nms [dense clutter]",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.0,
+  "tolerance": 0,
+  "notes": "kept OpenPCDet 205 ours 205 (nms_gpu replaced by CPU replica)"
+ },
+ {
+  "test": "BEV rotated IoU vs OpenPCDet boxes_iou_bev_cpu (3007 pairs incl. edge cases)",
+  "kind": "NUMERICAL",
+  "status": "DISCREPANCY",
+  "max_abs_err": 0.026062890887260437,
+  "tolerance": 0.0001,
+  "notes": "expected to differ: OpenPCDet kernel uses a 1 cm corner margin (iou3d_cpu.cpp check_in_box2d MARGIN=1e-2)"
+ },
+ {
+  "test": "INFO: cone boxes (0.35 m), BEV IoU ours vs OpenPCDet kernel",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 0.09689104557037354,
+  "tolerance": "informational",
+  "notes": "mean |diff| 1.54e-03; IoU>0.5 decision flips 9/5000. Kernel counts corners within 1 cm as inside (MARGIN=1e-2); ours matches shapely. Affects only NMS in OpenPCDet (eval uses KITTI rotate_iou)"
+ },
+ {
+  "test": "3D rotated IoU vs OpenPCDet boxes_iou3d_gpu formula (BEV overlap from CPU kernel)",
+  "kind": "NUMERICAL",
+  "status": "DISCREPANCY",
+  "max_abs_err": 0.008774563670158386,
+  "tolerance": 0.0001,
+  "notes": "CUDA kernel boxes_overlap_bev_gpu not executed on CPU; see gpu_crosscheck.py"
+ },
+ {
+  "test": "BEV rotated IoU vs shapely polygons (independent)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 1.564621925354004e-05,
+  "tolerance": 0.0001,
+  "notes": ""
+ },
+ {
+  "test": "KITTI evaluator's rotated BEV/3D IoU (numba CUDA sim) vs ours, lidar->camera converted",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 7.057829382250969e-05,
+  "tolerance": 0.0001,
+  "notes": ""
+ },
+ {
+  "test": "AP|R40 @IoU0.5 vs official KITTI evaluator (4 synthetic sets x 25 frames; all + 3 distance bins; out-of-range GT)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 1.4210854715202004e-14,
+  "tolerance": "1e-3 AP points",
+  "notes": "s0 all bev: KITTI 37.5017 ours 37.5017; s0 all 3d: KITTI 10.6713 ours 10.6713; s1 all bev: KITTI 30.2564 ours 30.2564; s1 all 3d: KITTI 10.8253 ours 10.8253; s2 all bev: KITTI 36.7289 ours 36.7289; s2 all 3d: KITTI 11.7097 ours 11.7097; s3 all bev: KITTI 31.7956 ours 31.7956; s3 all 3d: KITTI 13.0204 ours 13.0204"
+ },
+ {
+  "test": "Attention-PFN vs explicit Eqs. 2-8 (masked softmax over valid points, weighted sum)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 3.814697265625e-06,
+  "tolerance": 1e-05,
+  "notes": "output (500, 64) = M x C, same as max-pool PFN"
+ },
+ {
+  "test": "Attention-PFN: zero scores -> mean over valid points only (padding gets weight 0)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.86102294921875e-06,
+  "tolerance": 1e-05,
+  "notes": ""
+ },
+ {
+  "test": "Attention-PFN: gradient reaches score layer w",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": null,
+  "tolerance": null,
+  "notes": "|grad|=7.896e+02"
+ },
+ {
+  "test": "Coordinate Attention C=64 r=16 vs official CA structure, BN eval",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.384185791015625e-07,
+  "tolerance": 1e-05,
+  "notes": "official conv1 bias zeroed"
+ },
+ {
+  "test": "Coordinate Attention C=64 r=16 vs official CA structure, BN train",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.980232238769531e-07,
+  "tolerance": 1e-05,
+  "notes": "official conv1 bias ignored (BN follows; cancels in train mode)"
+ },
+ {
+  "test": "Coordinate Attention C=128 r=16 vs official CA structure, BN eval",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.384185791015625e-07,
+  "tolerance": 1e-05,
+  "notes": "official conv1 bias zeroed"
+ },
+ {
+  "test": "Coordinate Attention C=128 r=16 vs official CA structure, BN train",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 3.5762786865234375e-07,
+  "tolerance": 1e-05,
+  "notes": "official conv1 bias ignored (BN follows; cancels in train mode)"
+ },
+ {
+  "test": "Coordinate Attention C=256 r=16 vs official CA structure, BN eval",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.384185791015625e-07,
+  "tolerance": 1e-05,
+  "notes": "official conv1 bias zeroed"
+ },
+ {
+  "test": "Coordinate Attention C=256 r=16 vs official CA structure, BN train",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 2.980232238769531e-07,
+  "tolerance": 1e-05,
+  "notes": "official conv1 bias ignored (BN follows; cancels in train mode)"
+ },
+ {
+  "test": "3D-DIoU loss vs independent shapely implementation of 1 - IoU3D + rho^2/D^2",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 6.804556917927584e-13,
+  "tolerance": 1e-06,
+  "notes": "D = diagonal of axis-aligned enclosing cuboid (paper: 'smallest enclosing cuboid'; rotated variant not specified)"
+ },
+ {
+  "test": "3D-DIoU gradcheck (float64 finite differences, 20 generic box pairs, all 7 params)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": null,
+  "tolerance": "atol 1e-5 rtol 1e-4",
+  "notes": "gradient flows to x,y,z,l,w,h,yaw"
+ },
+ {
+  "test": "Total loss: L_diou_on - L_diou_off == 2.0 * 1.0 * L_DIoU (paper Eq. total loss)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": 1.1920928955078125e-07,
+  "tolerance": 1e-05,
+  "notes": "L_DIoU=0.4954"
+ },
+ {
+  "test": "3D-DIoU gradient reaches box regression head (end-to-end)",
+  "kind": "NUMERICAL",
+  "status": "PASS",
+  "max_abs_err": null,
+  "tolerance": null,
+  "notes": "|grad(diou on) - grad(off)|_1 = 1.522e+02; cls head unaffected: 0.0e+00"
+ }
+]

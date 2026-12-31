@@ -1,0 +1,48 @@
+{
+ "all": {
+  "AP_bev": 82.56748303160852,
+  "n_gt": 4285,
+  "AP_3d": 80.51285137941981,
+  "APAvg": 81.54016720551417
+ },
+ "0-10m": {
+  "AP_bev": 90.14184869095678,
+  "n_gt": 1688,
+  "AP_3d": 89.07092004231242,
+  "APAvg": 89.6063843666346
+ },
+ "10-15m": {
+  "AP_bev": 85.18385212263286,
+  "n_gt": 1349,
+  "AP_3d": 83.9006195491139,
+  "APAvg": 84.54223583587338
+ },
+ "15-20m": {
+  "AP_bev": 71.78308817059373,
+  "n_gt": 868,
+  "AP_3d": 67.46813109569648,
+  "APAvg": 69.6256096331451
+ },
+ "timing": {
+  "ms_per_frame_model_postproc": 36.59862433998191,
+  "FPS": 27.323431359346394,
+  "note": "batch 1, excludes PCD reading/voxelisation (CPU, in DataLoader)"
+ },
+ "best_val_epoch": 45,
+ "best_val_APAvg": 75.75689048900978,
+ "params_M": 4.814868,
+ "config": {
+  "pfn": "max",
+  "ca": false,
+  "diou": false,
+  "seed": 0
+ },
+ "test_label_snapshot_utc": "2026-12-30T14:09:31Z",
+ "provenance": {
+  "split_file": "splits/split_reviewed.json",
+  "split_sha256": "29e149174c492a872dfd0e65120dd245ed0c6def657f798d47a0d03c33bffae1",
+  "overlay_manifest_sha256": "c78a51ba3cc4954315a2bd1258da2e89a727d3ec1131cc0388bbc2f323be957e",
+  "ground_align_sha256": "358ea282ecfae759a74617d6afc49164c1fa10b83bfea00e04760e82f7311723",
+  "selection": "best validation APAvg (val split only); test evaluated once after training"
+ }
+}

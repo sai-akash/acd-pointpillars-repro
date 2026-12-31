@@ -1,0 +1,36 @@
+[PASS] A1 run_ablation.sh defines the 6 Table-4 configurations {'pp_baseline': '', 'attnpfn': '--pfn attn', 'ca': '--ca', 'diou': '--diou', 'attnpfn_ca': '--pfn attn --ca', 'acd_full': '--pfn attn --ca --diou'}
+[PASS] A1 pp_baseline: config differs from baseline only in nothing 
+[PASS] A1 attnpfn: config differs from baseline only in ['pfn'] 
+[PASS] A1 ca: config differs from baseline only in ['coord_attention'] 
+[PASS] A1 diou: config differs from baseline only in ['diou_loss'] 
+[PASS] A1 attnpfn_ca: config differs from baseline only in ['coord_attention', 'pfn'] 
+[PASS] A1 acd_full: config differs from baseline only in ['coord_attention', 'diou_loss', 'pfn'] 
+[PASS] B train.py end-to-end run succeeded 
+[PASS] B every evaluation during training used validation frames only ['val', 'val', 'test']
+[PASS] B test evaluated exactly once, as the last evaluation 
+[PASS] B best.pth only written right after validation evaluations (before any test call) saves: [['best.pth', 1], ['last.pth', 1], ['last.pth', 2], ['test_preds.pt', 3]]
+[PASS] B test_results.json records val-based selection + provenance hashes {"split_file": "splits/split_reviewed.json", "split_sha256": "29e149174c492a872dfd0e65120dd245ed0c6def657f798d47a0d03c33bffae1", "overlay_manifest_sha256": "c78a51ba3cc4954315a2bd1258da2e89a727d3ec1131cc0388bbc2f323be957e", "ground_align_sha256": "358ea282ecfae759a74617d6afc49164c1fa10b83bfea00e04760e82f7311723", "selection": "best validation APAvg (val split only); test evaluated once after training"}
+[PASS] A2 same seed -> all shared parameters/buffers identical at init 126 shared tensors; baseline-only: []
+[PASS] A2 ACD-only parameters are exactly Attention-PFN score + 3 CA modules 32 tensors, +17988 values
+[PASS] A3 identical batch order + augmented samples (GT-sampling, flip/rot/scale, pillar subset) for baseline and ACD, 2 epochs 12 batches compared
+[PASS] A3 epochs differ from each other (augmentation is re-drawn per epoch) 
+[PASS] A4 flags are read only in model construction / loss (source scan) 
+      train.py:74: cfg = Config(pfn=args.pfn, coord_attention=args.ca, diou_loss=args.diou, seed=args.seed,
+      train.py:176: res["config"] = {"pfn": cfg.pfn, "ca": cfg.coord_attention, "diou": cfg.diou_loss, "seed": cfg.seed}
+      acd/model.py:27: self.attn = cfg.pfn == "attn"
+      acd/model.py:112: if cfg.coord_attention:   # forked RNG (see PillarFeatureNet)
+      acd/model.py:161: self.pfn = PillarFeatureNet(cfg)
+      acd/model.py:195: f = self.pfn(batch["voxels"], batch["num"], batch["coords"])
+      acd/model.py:258: if cfg.diou_loss:
+[PASS] C Eqs.13-15: CA after all three downsampling blocks, inputs C@H/2, 2C@H/4, 4C@H/8 (same shape out) [(64, 384, 320), (128, 192, 160), (256, 96, 80)] (H,W = 768,640)
+[PASS] C Eqs.16-17: fused map = concat of upsampled CA outputs = 6C @ H/2 (384, 384, 320)
+[PASS] C CA reduction ratio r = 16 (shared 1x1 conv: 2C -> 2C/16) mid channels per block: [8, 8, 16] (min 8 as in the original CA code)
+/workspace/acd/acd_pointpillars_repro/acd/model.py:267: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  return total, {k: float(v) for k, v in tot.items()}
+[PASS] C Eqs.20-23: DIoU term == mean over POSITIVE anchors of 3D-DIoU(decode(pred residuals), matched GT) manual 0.508118 vs loss 0.508118, 46 positives
+[PASS] C Eqs.18-19,24: total = 1.0*cls + 2.0*(SmoothL1 + 1.0*DIoU) + 0.2*dir 3.672860 vs 3.672860
+[PASS] B test DataLoader is constructed after the training loop (source order) 
+
+23 checks, 0 failed
+PROTOCOL_EXIT=0

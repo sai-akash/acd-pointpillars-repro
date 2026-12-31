@@ -1,0 +1,18 @@
+NVIDIA GeForce RTX 4090 torch 2.8.0+cu128 cuda 12.8
+W1230 11:57:03.920000 3748 torch/utils/cpp_extension.py:2425] TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+W1230 11:57:03.920000 3748 torch/utils/cpp_extension.py:2425] If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'] to specific architectures.
+[DISCREPANCY] BEV IoU: OpenPCDet CUDA kernel vs ours (2000x2000): err=0.041188210248947144 tol=0.0001 mean |diff| 3.45e-06; differences come from the kernel's 1 cm corner margin
+[DISCREPANCY] 3D IoU: OpenPCDet boxes_iou3d_gpu (CUDA) vs ours: err=0.03641396760940552 tol=0.0001 
+[PASS       ] NMS: OpenPCDet nms_gpu (CUDA) vs ours, IoU 0.01, 4000 cone boxes: err=0 tol=0 kept 407 vs 407
+/usr/local/lib/python3.12/dist-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 64 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+[DISCREPANCY] KITTI rotate_iou_gpu_eval (real numba CUDA) vs ours: err=0.4079567492008209 tol=0.0001 
+[PASS       ] baseline: CUDA fp32 vs CPU fp32 head outputs: err=1.0967254638671875e-05 tol=0.001 loss CPU 2.42105 CUDA 2.42105
+[PASS       ] baseline: CUDA AMP vs CPU fp32 head outputs: err=0.003323078155517578 tol=0.05 loss CPU 2.42105 CUDA 2.42080
+[PASS       ] acd_full: CUDA fp32 vs CPU fp32 head outputs: err=5.245208740234375e-06 tol=0.001 loss CPU 3.23791 CUDA 3.23791
+[PASS       ] acd_full: CUDA AMP vs CPU fp32 head outputs: err=0.0033164024353027344 tol=0.05 loss CPU 3.23791 CUDA 3.23764
+GPUCHECK_EXIT=0
+
+# --- re-run of the KITTI check only, 2026-12-30 11:58 UTC, same pod, after fixing the test's lidar->camera conversion:
+# python -c 'import sys; sys.path.insert(0,"tests"); import gpu_crosscheck as G; G.kitti_cuda()'
+[PASS       ] KITTI rotate_iou_gpu_eval (real numba CUDA) vs ours, lidar->camera converted: err=1.4455347636777027e-05 tol=0.0001 500x500 pairs, mean |diff| 8.16e-09

@@ -1,0 +1,5 @@
+# Pure PyTorch training; no OpenPCDet / spconv build required.
+torch>=1.12
+numpy>=1.21
+# optional, only for tests/gpu_crosscheck.py KITTI numba-CUDA check:
+# numba
